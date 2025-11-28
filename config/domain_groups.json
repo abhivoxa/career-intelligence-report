@@ -1,0 +1,31 @@
+{
+  "strategic_leadership": {
+    "id": "strategic_leadership",
+    "label": "Strategic Leadership",
+    "description": "How clearly you see the bigger picture, anticipate shifts, and translate ambiguity into direction and choices.",
+    "domain_ids": [
+      "strategic_thinking",
+      "vision_innovation",
+      "decision_making",
+      "business_customer_sense"
+    ]
+  },
+  "influence_and_presence": {
+    "id": "influence_and_presence",
+    "label": "Influence & Executive Presence",
+    "description": "How effectively you align stakeholders, communicate direction, and lead people through disagreement and change.",
+    "domain_ids": [
+      "influence_communication",
+      "people_change_leadership"
+    ]
+  },
+  "execution_mastery": {
+    "id": "execution_mastery",
+    "label": "Execution Mastery",
+    "description": "How reliably you turn intent into outcomes under pressure, while staying grounded in your values.",
+    "domain_ids": [
+      "execution_ownership",
+      "integrity_emotional_leadership"
+    ]
+  }
+}

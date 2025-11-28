@@ -1,0 +1,16 @@
+
+{
+  "version": "v1",
+  "domain_thresholds": {
+    "strength": 4.0,
+    "develop": 3.0
+  },
+  "trait_thresholds": {
+    "high": 4.0,
+    "caution": 3.0
+  },
+  "domain_weights": {
+    "likert_weight": 0.7,
+    "sjt_weight": 0.3
+  }
+}

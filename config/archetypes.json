@@ -1,0 +1,144 @@
+[
+  {
+    "id": "strategic_thinker",
+    "name": "Strategic Thinker",
+    "description": "You see patterns quickly, frame problems clearly, and guide decisions with structured reasoning.",
+    "priority":3,
+    "rules": {
+      "min_domain_scores": {
+        "strategic_thinking": 3.8
+      },
+      "max_domain_scores": {
+        "execution_ownership": 3.6
+      },
+      "high_traits": ["learning_agility"],
+      "low_traits": []
+    },
+    "visual": {
+      "icon": "🧠",
+      "bg_class": "bg-indigo-500/25",
+      "accent_class": "text-indigo-200"
+    }
+  },
+
+  {
+    "id": "strategic_operator",
+    "name": "Strategic Operator",
+    "description": "You balance vision with execution. You think ahead yet stay grounded in practical, disciplined delivery.",
+    "priority":4,
+    "rules": {
+      "min_domain_scores": {
+        "strategic_thinking": 3.7,
+        "execution_ownership": 3.5
+      },
+      "max_domain_scores": {
+        "influence_communication": 3.5
+      },
+      "high_traits": ["learning_agility", "action_orientation"],
+      "low_traits": []
+    },
+    "visual": {
+      "icon": "🧭",
+      "bg_class": "bg-sky-500/25",
+      "accent_class": "text-sky-200"
+    }
+  },
+
+  {
+    "id": "people_connector",
+    "name": "People Connector",
+    "description": "You move work through relationships, clarity, and alignment. People trust you because you listen deeply and communicate clearly.",
+    "rules": {
+      "min_domain_scores": {
+        "influence_communication": 3.9
+      },
+      "max_domain_scores": {},
+      "high_traits": ["collaborative_style"],
+      "low_traits": []
+    },
+    "visual": {
+      "icon": "🤝",
+      "bg_class": "bg-emerald-500/25",
+      "accent_class": "text-emerald-200"
+    }
+  },
+
+  {
+    "id": "execution_driver",
+    "name": "Execution Driver",
+    "description": "You take ownership, close loops, and create progress with discipline. You bring structure and follow-through.",
+    "rules": {
+      "min_domain_scores": {
+        "execution_ownership": 3.9
+      },
+      "max_domain_scores": {},
+      "high_traits": ["action_orientation"],
+      "low_traits": []
+    },
+    "visual": {
+      "icon": "⚡",
+      "bg_class": "bg-yellow-500/25",
+      "accent_class": "text-yellow-200"
+    }
+  },
+
+  {
+    "id": "systems_builder",
+    "name": "Systems Builder",
+    "description": "You create clarity through structure—reducing chaos, building repeatability, and enabling scale.",
+    "rules": {
+      "min_domain_scores": {
+        "execution_ownership": 3.6,
+        "strategic_thinking": 3.4
+      },
+      "max_domain_scores": {},
+      "high_traits": ["learning_agility"],
+      "low_traits": ["caution_innovation"]
+    },
+    "visual": {
+      "icon": "🧩",
+      "bg_class": "bg-teal-500/25",
+      "accent_class": "text-teal-200"
+    }
+  },
+
+  {
+    "id": "change_shaper",
+    "name": "Change Shaper",
+    "description": "You bring energy and adaptability. You navigate ambiguity well and help others adjust to shifting priorities.",
+    "rules": {
+      "min_domain_scores": {
+        "influence_communication": 3.6
+      },
+      "max_domain_scores": {},
+      "high_traits": ["learning_agility"],
+      "low_traits": ["risk_tolerance_low"]
+    },
+    "visual": {
+      "icon": "🌪️",
+      "bg_class": "bg-rose-500/25",
+      "accent_class": "text-rose-200"
+    }
+  },
+
+  {
+    "id": "balanced_builder",
+    "name": "Balanced Builder",
+    "description": "You bring balanced strengths across strategy, execution, and collaboration. Others experience you as steady, adaptable, and grounded.",
+    "rules": {
+      "min_domain_scores": {
+        "strategic_thinking": 3.3,
+        "execution_ownership": 3.3,
+        "influence_communication": 3.3
+      },
+      "max_domain_scores": {},
+      "high_traits": [],
+      "low_traits": []
+    },
+    "visual": {
+      "icon": "⚖️",
+      "bg_class": "bg-purple-500/25",
+      "accent_class": "text-purple-200"
+    }
+  }
+]

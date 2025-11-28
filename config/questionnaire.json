@@ -1,0 +1,909 @@
+{
+  "metadata": {
+    "version": "v21",
+    "likert_scale": {
+      "min": 1,
+      "max": 5
+    }
+  },
+  "domains": [
+    {
+      "id": "strategic_thinking",
+      "name": "Strategic Thinking",
+      "description": "How effectively you scan the environment, connect dots, and translate ambiguity into direction.",
+      "subdomains": [
+        {
+          "id": "st_signal_sense",
+          "name": "Signal Sensing",
+          "description": "Noticing weak signals and early shifts in the environment."
+        },
+        {
+          "id": "st_structuring",
+          "name": "Problem Structuring",
+          "description": "Translating messy problems into solvable, structured questions."
+        },
+        {
+          "id": "st_prioritization",
+          "name": "Prioritisation & Focus",
+          "description": "Choosing what to do now vs later based on impact."
+        }
+      ]
+    },
+    {
+      "id": "execution_ownership",
+      "name": "Execution & Ownership",
+      "description": "How reliably you drive outcomes, manage trade-offs, and own results.",
+      "subdomains": [
+        {
+          "id": "eo_planning",
+          "name": "Planning & Decomposition",
+          "description": "Turning strategy into concrete plans and milestones."
+        },
+        {
+          "id": "eo_followthrough",
+          "name": "Follow-through & Accountability",
+          "description": "Tracking commitments and closing loops."
+        }
+      ]
+    },
+    {
+      "id": "influence_communication",
+      "name": "Influence & Communication",
+      "description": "How you align stakeholders, handle conflict, and tell the story.",
+      "subdomains": [
+        {
+          "id": "ic_stakeholder",
+          "name": "Stakeholder Mapping",
+          "description": "Understanding who matters and how to engage them."
+        },
+        {
+          "id": "ic_narrative",
+          "name": "Narrative & Storytelling",
+          "description": "Framing problems and solutions in a way others can support."
+        }
+      ]
+    },
+    {
+      "id": "vision_innovation",
+      "name": "Vision & Innovation",
+      "description": "How you anticipate change, challenge the status quo, and experiment with new approaches.",
+      "subdomains": [
+        {
+          "id": "vi_trend_sense",
+          "name": "Trend & Change Awareness",
+          "description": "Tracking external trends and shifts that affect your business."
+        },
+        {
+          "id": "vi_experimentation",
+          "name": "Experimentation & Risked Trials",
+          "description": "Running thoughtful experiments, even when outcomes are uncertain."
+        }
+      ]
+    },
+    {
+      "id": "decision_making",
+      "name": "Decision Making",
+      "description": "How you make timely, balanced decisions under uncertainty and disagreement.",
+      "subdomains": [
+        {
+          "id": "dm_speed",
+          "name": "Decision Speed in Ambiguity",
+          "description": "Moving forward without waiting for perfect information."
+        },
+        {
+          "id": "dm_rigour",
+          "name": "Rigour & Trade-off Thinking",
+          "description": "Balancing data, intuition, and trade-offs in decisions."
+        }
+      ]
+    },
+    {
+      "id": "business_customer_sense",
+      "name": "Business & Customer Sense",
+      "description": "How clearly you understand financial levers and customer impact.",
+      "subdomains": [
+        {
+          "id": "bc_commercial",
+          "name": "Commercial Awareness",
+          "description": "Understanding revenue, cost, and profitability drivers."
+        },
+        {
+          "id": "bc_customer",
+          "name": "Customer Insight",
+          "description": "Understanding customer needs, pain points, and impact."
+        }
+      ]
+    },
+    {
+      "id": "people_change_leadership",
+      "name": "People & Change Leadership",
+      "description": "How you delegate, coach, handle conflict, and lead change.",
+      "subdomains": [
+        {
+          "id": "pcl_delegation_coaching",
+          "name": "Delegation & Coaching",
+          "description": "Developing others through clear delegation and feedback."
+        },
+        {
+          "id": "pcl_conflict_change",
+          "name": "Conflict & Change Management",
+          "description": "Addressing conflict and guiding people through change."
+        }
+      ]
+    },
+    {
+      "id": "integrity_emotional_leadership",
+      "name": "Integrity & Emotional Leadership",
+      "description": "How you regulate emotions, act with integrity, and handle pressure.",
+      "subdomains": [
+        {
+          "id": "ie_emotional_regulation",
+          "name": "Emotional Regulation",
+          "description": "Staying composed and effective under stress."
+        },
+        {
+          "id": "ie_values_alignment",
+          "name": "Values & Ethics",
+          "description": "Acting consistently with stated values and principles."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ST1",
+      "text": "I routinely step back from day-to-day tasks to scan for medium to long-term shifts.",
+      "type": "likert",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_signal_sense",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "ST2",
+      "text": "(R) I mostly react to what is immediately in front of me rather than scanning ahead.",
+      "type": "likert",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_signal_sense",
+      "reverse": true,
+      "trait_id": null
+    },
+    {
+      "id": "ST3",
+      "text": "I connect decisions in my area to longer-term business impact.",
+      "type": "likert",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_prioritization",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "ST4",
+      "text": "I can quickly see patterns in messy or ambiguous information.",
+      "type": "likert",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_structuring",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "ST5",
+      "text": "(R) I am usually too busy with urgent tasks to think beyond this quarter.",
+      "type": "likert",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_prioritization",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "VI1",
+      "text": "I actively track trends and changes that could impact my industry.",
+      "type": "likert",
+      "domain_id": "vision_innovation",
+      "subdomain_id": "vi_trend_sense",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "VI2",
+      "text": "I often suggest ideas that challenge how we have always done things.",
+      "type": "likert",
+      "domain_id": "vision_innovation",
+      "subdomain_id": "vi_experimentation",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "VI3",
+      "text": "I am comfortable running small experiments even if they might fail.",
+      "type": "likert",
+      "domain_id": "vision_innovation",
+      "subdomain_id": "vi_experimentation",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "VI4",
+      "text": "(R) I prefer to wait until other teams prove an idea before I try it.",
+      "type": "likert",
+      "domain_id": "vision_innovation",
+      "subdomain_id": "vi_trend_sense",
+      "reverse": true,
+      "trait_id": null
+    },
+    {
+      "id": "VI5",
+      "text": "(R) I discourage new approaches unless there is a clear playbook already.",
+      "type": "likert",
+      "domain_id": "vision_innovation",
+      "subdomain_id": "vi_experimentation",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "EO1",
+      "text": "I translate goals into clear milestones with owners and dates.",
+      "type": "likert",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_planning",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "EO2",
+      "text": "I track progress against targets and act early when things slip.",
+      "type": "likert",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_followthrough",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "EO3",
+      "text": "I close loops and follow through on commitments reliably.",
+      "type": "likert",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_followthrough",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "EO4",
+      "text": "I proactively remove blockers for myself and others.",
+      "type": "likert",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_followthrough",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "EO5",
+      "text": "(R) I often end up explaining delays instead of delivering on time.",
+      "type": "likert",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_followthrough",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "IC1",
+      "text": "I adapt my communication style when I speak to executives, peers, or team members.",
+      "type": "likert",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_narrative",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IC2",
+      "text": "I can gain buy-in even from people who do not report to me.",
+      "type": "likert",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_stakeholder",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IC3",
+      "text": "I build cross-functional coalitions to move important initiatives.",
+      "type": "likert",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_stakeholder",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IC4",
+      "text": "I use both data and stories to make my recommendations compelling.",
+      "type": "likert",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_narrative",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IC5",
+      "text": "(R) I struggle to influence decisions outside my direct control.",
+      "type": "likert",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_stakeholder",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "DM1",
+      "text": "I make timely decisions even when I do not have full information.",
+      "type": "likert",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_speed",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "DM2",
+      "text": "I balance data and intuition depending on the type of decision.",
+      "type": "likert",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_rigour",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "DM3",
+      "text": "I clearly weigh trade-offs between short-term wins and long-term outcomes.",
+      "type": "likert",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_rigour",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "DM4",
+      "text": "(R) I often postpone decisions because I am searching for more data.",
+      "type": "likert",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_speed",
+      "reverse": true,
+      "trait_id": null
+    },
+    {
+      "id": "DM5",
+      "text": "(R) I avoid making tough calls when there is disagreement or ambiguity.",
+      "type": "likert",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_speed",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "BC1",
+      "text": "I understand how my work links to revenue, cost, or profitability.",
+      "type": "likert",
+      "domain_id": "business_customer_sense",
+      "subdomain_id": "bc_commercial",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "BC2",
+      "text": "I can explain key financial or performance metrics for my area.",
+      "type": "likert",
+      "domain_id": "business_customer_sense",
+      "subdomain_id": "bc_commercial",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "BC3",
+      "text": "I have a clear picture of our customers’ needs and pain points.",
+      "type": "likert",
+      "domain_id": "business_customer_sense",
+      "subdomain_id": "bc_customer",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "BC4",
+      "text": "(R) I rarely think about customer impact when making decisions.",
+      "type": "likert",
+      "domain_id": "business_customer_sense",
+      "subdomain_id": "bc_customer",
+      "reverse": true,
+      "trait_id": null
+    },
+    {
+      "id": "BC5",
+      "text": "(R) I rarely think about how process changes affect financial results.",
+      "type": "likert",
+      "domain_id": "business_customer_sense",
+      "subdomain_id": "bc_commercial",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "PC1",
+      "text": "I delegate with clarity, while letting others own the work.",
+      "type": "likert",
+      "domain_id": "people_change_leadership",
+      "subdomain_id": "pcl_delegation_coaching",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "PC2",
+      "text": "I coach others through regular feedback and development conversations.",
+      "type": "likert",
+      "domain_id": "people_change_leadership",
+      "subdomain_id": "pcl_delegation_coaching",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "PC3",
+      "text": "I address conflicts directly and constructively rather than avoiding them.",
+      "type": "likert",
+      "domain_id": "people_change_leadership",
+      "subdomain_id": "pcl_conflict_change",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "PC4",
+      "text": "I lead or support change with clear communication and follow-through.",
+      "type": "likert",
+      "domain_id": "people_change_leadership",
+      "subdomain_id": "pcl_conflict_change",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "PC5",
+      "text": "(R) It often feels easier to do things myself than to develop others.",
+      "type": "likert",
+      "domain_id": "people_change_leadership",
+      "subdomain_id": "pcl_delegation_coaching",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "IE1",
+      "text": "I stay composed and effective under pressure.",
+      "type": "likert",
+      "domain_id": "integrity_emotional_leadership",
+      "subdomain_id": "ie_emotional_regulation",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IE2",
+      "text": "I admit mistakes openly and work to correct them.",
+      "type": "likert",
+      "domain_id": "integrity_emotional_leadership",
+      "subdomain_id": "ie_values_alignment",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IE3",
+      "text": "I act in line with my values even when it is inconvenient.",
+      "type": "likert",
+      "domain_id": "integrity_emotional_leadership",
+      "subdomain_id": "ie_values_alignment",
+      "reverse": false,
+      "trait_id": null
+    },
+    {
+      "id": "IE4",
+      "text": "(R) I let stress or frustration drive my reactions at work.",
+      "type": "likert",
+      "domain_id": "integrity_emotional_leadership",
+      "subdomain_id": "ie_emotional_regulation",
+      "reverse": true,
+      "trait_id": null
+    },
+    {
+      "id": "IE5",
+      "text": "(R) In practice, getting results matters more to me than how I get them.",
+      "type": "likert",
+      "domain_id": "integrity_emotional_leadership",
+      "subdomain_id": "ie_values_alignment",
+      "reverse": true,
+      "trait_id": null
+    },
+
+    {
+      "id": "T9_AO_1",
+      "text": "I move forward even when the path is not fully clear.",
+      "type": "psychometric",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_followthrough",
+      "reverse": false,
+      "trait_id": "action_orientation"
+    },
+    {
+      "id": "T9_AO_2",
+      "text": "(R) I prefer to perfect the plan before taking the first step.",
+      "type": "psychometric",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_planning",
+      "reverse": true,
+      "trait_id": "action_orientation"
+    },
+    {
+      "id": "T9_AO_3",
+      "text": "I take initiative rather than waiting for direction.",
+      "type": "psychometric",
+      "domain_id": "execution_ownership",
+      "subdomain_id": "eo_followthrough",
+      "reverse": false,
+      "trait_id": "action_orientation"
+    },
+
+    {
+      "id": "T10_RT_1",
+      "text": "High-stakes decisions energize me.",
+      "type": "psychometric",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_speed",
+      "reverse": false,
+      "trait_id": "risk_tolerance"
+    },
+    {
+      "id": "T10_RT_2",
+      "text": "After setbacks, I regain momentum reasonably quickly.",
+      "type": "psychometric",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_rigour",
+      "reverse": false,
+      "trait_id": "risk_tolerance"
+    },
+    {
+      "id": "T10_RT_3",
+      "text": "(R) Uncertainty often makes me delay or avoid action.",
+      "type": "psychometric",
+      "domain_id": "decision_making",
+      "subdomain_id": "dm_speed",
+      "reverse": true,
+      "trait_id": "risk_tolerance"
+    },
+
+    {
+      "id": "T11_LA_1",
+      "text": "I actively seek opportunities outside my comfort zone.",
+      "type": "psychometric",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_signal_sense",
+      "reverse": false,
+      "trait_id": "learning_agility"
+    },
+    {
+      "id": "T11_LA_2",
+      "text": "I change how I work when I receive useful feedback.",
+      "type": "psychometric",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_structuring",
+      "reverse": false,
+      "trait_id": "learning_agility"
+    },
+    {
+      "id": "T11_LA_3",
+      "text": "(R) I prefer to stick to methods I already know work.",
+      "type": "psychometric",
+      "domain_id": "strategic_thinking",
+      "subdomain_id": "st_prioritization",
+      "reverse": true,
+      "trait_id": "learning_agility"
+    },
+
+    {
+      "id": "T12_CS_1",
+      "text": "I involve relevant stakeholders early to build alignment.",
+      "type": "psychometric",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_stakeholder",
+      "reverse": false,
+      "trait_id": "collaborative_style"
+    },
+    {
+      "id": "T12_CS_2",
+      "text": "I can make independent decisions when needed without over-checking.",
+      "type": "psychometric",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_narrative",
+      "reverse": false,
+      "trait_id": "collaborative_style"
+    },
+    {
+      "id": "T12_CS_3",
+      "text": "(R) I rarely change my mind once I have formed a view.",
+      "type": "psychometric",
+      "domain_id": "influence_communication",
+      "subdomain_id": "ic_stakeholder",
+      "reverse": true,
+      "trait_id": "collaborative_style"
+    }
+  ],  
+  "sjt": [
+    {
+      "id": "SJT1",
+      "prompt": "You are leading a cross-functional project with a tight deadline. Midway, a senior stakeholder asks for a new feature that will please an important client but adds complexity. Rank what you would most likely do.",
+      "dimension_id": "strategic_thinking",
+      "expert_ranking": ["B", "C", "A", "D"],
+      "weights": {
+        "B": 1.0,
+        "C": 0.7,
+        "A": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediately agree to add the feature and push the team to work harder so the deadline is not missed.",
+          "expert_rank": 3
+        },
+        {
+          "id": "B",
+          "text": "Ask clarifying questions, map the impact on scope/timeline, and propose options (e.g., trade-offs or a phased approach).",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Push back firmly and say changes are not possible at this stage.",
+          "expert_rank": 2
+        },
+        {
+          "id": "D",
+          "text": "Escalate to your manager and ask them to decide what to do.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT2",
+      "prompt": "You need a key team from another function to support an initiative, but their manager has not prioritized your request. Rank what you would most likely do.",
+      "dimension_id": "influence_communication",
+      "expert_ranking": ["B", "C", "A", "D"],
+      "weights": {
+        "B": 1.0,
+        "C": 0.7,
+        "A": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Send a sharply worded email copying senior leaders to highlight the lack of support.",
+          "expert_rank": 3
+        },
+        {
+          "id": "B",
+          "text": "Request a short meeting with the manager, share the bigger picture, and explore how your project aligns with their goals.",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Bypass the manager and directly ask their team members for help.",
+          "expert_rank": 2
+        },
+        {
+          "id": "D",
+          "text": "Drop the request and focus only on what you can control within your own function.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT3",
+      "prompt": "Your market is shifting quickly due to a new competitor. Your leadership wants fresh ideas to respond, but the team feels overwhelmed with existing work. Rank what you would most likely do.",
+      "dimension_id": "vision_innovation",
+      "expert_ranking": ["B", "C", "A", "D"],
+      "weights": {
+        "B": 1.0,
+        "C": 0.7,
+        "A": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Run a brainstorming meeting immediately and ask everyone to submit 10 ideas within 24 hours.",
+          "expert_rank": 3
+        },
+        {
+          "id": "B",
+          "text": "Choose a small cross-functional group, gather key data on the competitor, and run a short structured idea sprint.",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Ask the team to identify 1–2 low-effort experiments that could be run alongside current priorities.",
+          "expert_rank": 2
+        },
+        {
+          "id": "D",
+          "text": "Wait for leadership to provide more guidance before driving any new activity.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT4",
+      "prompt": "Your company is considering a shift into a new customer segment. Leadership asks you for an early recommendation with limited data available. Rank what you would most likely do.",
+      "dimension_id": "strategic_thinking",
+      "expert_ranking": ["B", "A", "C", "D"],
+      "weights": {
+        "B": 1.0,
+        "A": 0.7,
+        "C": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Draft a recommendation based on your intuition and experience since data is limited.",
+          "expert_rank": 2
+        },
+        {
+          "id": "B",
+          "text": "Identify 3–4 critical assumptions and run quick validations (expert calls, customer scans) before proposing a direction.",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Recommend delaying the decision until more robust data is available.",
+          "expert_rank": 3
+        },
+        {
+          "id": "D",
+          "text": "Redirect the question to another team you believe has more expertise.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT5",
+      "prompt": "Your team disagrees on whether to launch a new initiative this quarter. Information is incomplete, and waiting may cause you to miss an opportunity. Rank what you would most likely do.",
+      "dimension_id": "decision_making",
+      "expert_ranking": ["B", "A", "C", "D"],
+      "weights": {
+        "B": 1.0,
+        "A": 0.7,
+        "C": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Make a quick decision based on the majority viewpoint and move forward.",
+          "expert_rank": 2
+        },
+        {
+          "id": "B",
+          "text": "Clarify the top 1–2 uncertainties, assess risk vs reward, and make a timely decision even if data is incomplete.",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Hold more meetings until full consensus is achieved to avoid friction later.",
+          "expert_rank": 3
+        },
+        {
+          "id": "D",
+          "text": "Postpone the decision entirely until complete data is available.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT6",
+      "prompt": "You identify a potential risk in a critical project that may impact delivery. The data is early and uncertain, and the team is already stretched. Rank what you would most likely do.",
+      "dimension_id": "decision_making",
+      "expert_ranking": ["A", "B", "C", "D"],
+      "weights": {
+        "A": 1.0,
+        "B": 0.7,
+        "C": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Flag it early to stakeholders with clear probabilities, potential impacts, and mitigation options.",
+          "expert_rank": 1
+        },
+        {
+          "id": "B",
+          "text": "Quietly monitor the risk until there is more concrete evidence before raising it.",
+          "expert_rank": 2
+        },
+        {
+          "id": "C",
+          "text": "Try to handle it yourself without involving others so the team doesn’t get worried.",
+          "expert_rank": 3
+        },
+        {
+          "id": "D",
+          "text": "Escalate the issue immediately and ask leadership to decide what to do.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT7",
+      "prompt": "You’re leading a team through an important change. Some members are resisting and slowing down progress. Rank what you would most likely do.",
+      "dimension_id": "people_change_leadership",
+      "expert_ranking": ["B", "A", "C", "D"],
+      "weights": {
+        "B": 1.0,
+        "A": 0.7,
+        "C": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Share a strong message reinforcing non-negotiables and reiterating leadership expectations.",
+          "expert_rank": 2
+        },
+        {
+          "id": "B",
+          "text": "Meet the resistors individually to understand concerns, clarify the ‘why’, and co-create the transition path.",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Reassign the resisting members to different workstreams where they have less impact.",
+          "expert_rank": 3
+        },
+        {
+          "id": "D",
+          "text": "Ignore the resistance and hope the group aligns on its own as momentum builds.",
+          "expert_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "SJT8",
+      "prompt": "A high-performing team member has recently become disengaged and their work quality is dropping. Deadlines are at risk. Rank what you would most likely do.",
+      "dimension_id": "people_change_leadership",
+      "expert_ranking": ["B", "A", "C", "D"],
+      "weights": {
+        "B": 1.0,
+        "A": 0.7,
+        "C": 0.3,
+        "D": 0.0
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Offer direct feedback about missed expectations and set clear performance checkpoints.",
+          "expert_rank": 2
+        },
+        {
+          "id": "B",
+          "text": "Have a private conversation to understand what’s driving the change and explore support options while resetting expectations.",
+          "expert_rank": 1
+        },
+        {
+          "id": "C",
+          "text": "Redistribute their work to others temporarily to avoid delays.",
+          "expert_rank": 3
+        },
+        {
+          "id": "D",
+          "text": "Wait for their performance to recover on its own, assuming it’s a temporary phase.",
+          "expert_rank": 4
+        }
+      ]
+    }
+  ]
+}
+
+

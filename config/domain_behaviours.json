@@ -1,0 +1,22 @@
+[
+  {
+    "domain_id": "strategic_thinking",
+    "tactical_default": "Stays close to current goals and reacts to urgent inputs. Scans for risks mainly when something is already on fire. Strategy conversations tend to be about fixing immediate issues.",
+    "expert_pattern": "Regularly scans the environment for signals, frames 2–3 plausible futures, and translates them into clear choices. Uses simple maps, options, and trade-offs to guide senior conversations."
+  },
+  {
+    "domain_id": "execution_delivery",
+    "tactical_default": "Focuses on tasks and immediate deadlines. Tracks work through ad-hoc check-ins and personal heroics. Issues are fixed late, often after stakeholders escalate.",
+    "expert_pattern": "Breaks work into clear milestones, owners, and leading indicators. Spots slippage early and renegotiates scope or resources openly. Builds simple routines so teams can execute without constant fire-fighting."
+  },
+  {
+    "domain_id": "influence_communication",
+    "tactical_default": "Sends updates and decks that describe what is happening, but not always why it matters. Difficult conversations may be delayed or handled via email.",
+    "expert_pattern": "Shapes narratives around ‘why now’ and ‘what changes for whom’. Maps stakeholders, plans touchpoints, and uses stories, visuals, and data to move decisions. Handles conflict in live conversations, not through slow escalation."
+  },
+  {
+    "domain_id": "people_change_leadership",
+    "tactical_default": "Treats change as a sequence of tasks and announcements. Focuses on timelines rather than how people experience the shift.",
+    "expert_pattern": "Thinks about change as an emotional journey. Prepares sponsors, middle managers, and front-line guides. Plans for resistance, learning curves, and visible early wins."
+  }
+]

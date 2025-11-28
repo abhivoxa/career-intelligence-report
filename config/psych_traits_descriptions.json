@@ -1,0 +1,27 @@
+{
+  "action_orientation": {
+    "high": "You like to move quickly from idea to execution and learn by doing.",
+    "balanced": "You can switch between reflection and decisive action as needed.",
+    "caution": "You may over-analyse or wait for perfect information before acting."
+  },
+  "risk_tolerance": {
+    "high": "You are comfortable taking calculated risks when the upside is meaningful.",
+    "balanced": "You weigh risk and reward carefully before committing.",
+    "caution": "You tend to favour safety and predictability, which can reduce downside but also slow bold bets."
+  },
+  "learning_agility": {
+    "high": "You actively seek new ideas and adapt quickly when the context shifts.",
+    "balanced": "You balance learning new things with refining what already works.",
+    "caution": "You may prefer familiar approaches, which can slow you down in fast-changing environments."
+  },
+  "collaborative_style": {
+    "high": "You invest in relationships and tend to create high-trust, collaborative environments.",
+    "balanced": "You collaborate when it matters, without becoming dependent on consensus.",
+    "caution": "You may lean more on individual execution, which can limit buy-in or shared ownership."
+  },
+  "_defaults": {
+    "high": "This tendency shows up strongly in how you lead day to day.",
+    "balanced": "This tendency looks broadly balanced in your profile.",
+    "caution": "This is an area where your default style can sometimes create friction."
+  }
+}

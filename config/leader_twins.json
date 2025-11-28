@@ -1,0 +1,68 @@
+{
+  "strategic_operator": {
+    "id": "lt_strategic_operator",
+    "name": "The Strategic Operator",
+    "role": "Leaders who bridge vision and execution",
+    "description": "Leaders who excel at both setting strategic direction and driving disciplined execution — turning abstract vision into concrete results.",
+    "notes": [
+      "Satya Nadella transformed Microsoft by pairing bold strategic reframing (cloud-first) with disciplined cultural and operational execution",
+      "Tim Cook scaled Apple’s global operations with unmatched supply-chain precision while still enabling major product transitions",
+      "Gail Boudreaux reshaped Anthem (Elevance Health) by aligning strategy, cost discipline, and operational modernization across multiple business units"
+    ]
+  },
+  "people_connector": {
+    "id": "lt_people_connector",
+    "name": "The People Connector",
+    "role": "Leaders who create alignment and momentum",
+    "description": "Leaders who move organizations forward through influence, storytelling, and relationship-building rather than formal authority.",
+    "notes": [
+      "Sheryl Sandberg built Facebook’s revenue engine by aligning engineering, marketing, and sales around a unified advertising narrative",
+      "Indra Nooyi drove global change at PepsiCo by framing strategy through values (“Performance with Purpose”) and creating deep cross-cultural alignment",
+      "Patagonia’s Yvon Chouinard mobilized employees and partners through mission-driven storytelling that created loyalty beyond hierarchy"
+    ]
+  },
+  "execution_anchor": {
+    "id": "lt_execution_anchor",
+    "name": "The Execution Anchor",
+    "role": "Leaders who deliver reliably under pressure",
+    "description": "Leaders organizations depend on for flawless execution during critical moments — they ensure things actually ship with quality.",
+    "notes": [
+      "Gwynne Shotwell scaled SpaceX from experimental operations into a highly reliable commercial launch business through disciplined execution systems",
+      "Jeff Weiner grew LinkedIn by installing clear operating cadences, predictable delivery mechanisms, and a culture of accountability",
+      "Lisa Su led AMD’s turnaround by driving engineering discipline, delivery precision, and consistent execution across multi-year product roadmaps"
+    ]
+  },
+  "strategic_thinker": {
+    "id": "lt_strategic_thinker",
+    "name": "The Strategic Thinker",
+    "role": "Leaders who see patterns and possibilities others miss",
+    "description": "Visionary leaders who excel at reframing complex problems, spotting opportunities before they’re obvious, and thinking several moves ahead.",
+    "notes": [
+      "Jensen Huang bet on GPU computing years before mainstream AI, repositioning NVIDIA from gaming hardware to the backbone of modern AI infrastructure",
+      "Reed Hastings repeatedly reinvented Netflix — from DVD rental to streaming to original content — by anticipating technological and consumer shifts",
+      "Anne Wojcicki built 23andMe by spotting early consumer genomics trends and challenging outmoded assumptions in biotech and healthcare"
+    ]
+  },
+  "emerging_strategist": {
+    "id": "lt_emerging_strategist",
+    "name": "The Emerging Strategist",
+    "role": "Leaders whose strategic capabilities are crystallizing",
+    "description": "Leaders in a pivotal growth phase — their strategic thinking is gaining sophistication and they're ready to operate at greater scope.",
+    "notes": [
+      "Sundar Pichai demonstrated emerging strategic range when he grew Chrome into a platform that reshaped Google’s ecosystem before moving into broader leadership",
+      "Susan Wojcicki showed early strategic depth by leading YouTube’s monetization strategy and scaling it before stepping into the CEO role",
+      "Arvind Krishna showed rising strategic clarity inside IBM through hybrid cloud and AI bets before becoming CEO"
+    ]
+  },
+  "balanced_builder": {
+    "id": "lt_balanced_builder",
+    "name": "The Balanced Builder",
+    "role": "Leaders with versatile, well-rounded foundations",
+    "description": "Leaders who bring adaptable capability across strategy, execution, and people — valued for their versatility and broad contribution.",
+    "notes": [
+      "Satya Nadella showed balanced-builder traits early — moving across engineering, business, and strategy roles before taking on cloud transformation",
+      "Mary Barra built broad leadership depth across engineering, operations, and strategy at GM before leading its cultural and EV transformation",
+      "Adena Friedman built well-rounded leadership at Nasdaq by blending product strategy, market operations, regulation navigation, and technology modernization"
+    ]
+  }
+}

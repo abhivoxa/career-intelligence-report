@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "version": "v1",
+    "horizons": {
+      "short_term": "0–6 months",
+      "mid_term": "6–12 months",
+      "long_term": "12–18 months"
+    }
+  },
+  "clusters": {
+    "strategic_leadership": {
+      "label": "Strategic Leadership",
+      "default_objectives": {
+        "short_term": [
+          {
+            "id": "sl_clarity_focus",
+            "label": "Create clarity on 1–2 strategic priorities for your role.",
+            "stretch_factor": 2
+          }
+        ],
+        "mid_term": [
+          {
+            "id": "sl_influence_roadmap",
+            "label": "Shape and socialize a simple strategy roadmap for your area.",
+            "stretch_factor": 3
+          }
+        ],
+        "long_term": [
+          {
+            "id": "sl_thought_partner",
+            "label": "Be seen as a thought partner on strategic choices beyond your immediate scope.",
+            "stretch_factor": 4
+          }
+        ]
+      },
+      "micro_actions": [
+        {
+          "id": "sl_weekly_think_time",
+          "label": "Block 60 minutes of weekly 'think time' to step back from delivery and scan for patterns.",
+          "stretch_factor": 2
+        },
+        {
+          "id": "sl_pattern_log",
+          "label": "Maintain a simple 'pattern log' where you note 3–5 recurring themes you notice in customers, competitors, or internal decisions.",
+          "stretch_factor": 2
+        },
+        {
+          "id": "sl_tradeoff_journal",
+          "label": "After major decisions, write a 5-line summary of the trade-offs you considered and what you would repeat or change.",
+          "stretch_factor": 3
+        },
+        {
+          "id": "sl_exec_brief_one_pager",
+          "label": "For one initiative, create a single-page brief (context, options, recommendation) and use it in your next leadership conversation.",
+          "stretch_factor": 4
+        }
+      ],
+      "projects": [
+        {
+          "id": "sl_own_mini_strategy_pod",
+          "label": "Lead a small 'strategy pod' to define 2–3 bets for your area over the next 12–18 months.",
+          "stretch_factor": 4
+        },
+        {
+          "id": "sl_customer_backward_project",
+          "label": "Run a customer-backward project: interview 5–10 customers and translate insights into 1–2 specific changes.",
+          "stretch_factor": 3
+        }
+      ],
+      "learning_resources": [
+        {
+          "id": "sl_book_good_strategy_bad_strategy",
+          "type": "book",
+          "title": "Good Strategy / Bad Strategy",
+          "creator": "Richard Rumelt",
+          "recommended_horizon": "short_term"
+        },
+        {
+          "id": "sl_book_play_bigger",
+          "type": "book",
+          "title": "Play Bigger",
+          "creator": "Al Ramadan et al.",
+          "recommended_horizon": "mid_term"
+        },
+        {
+          "id": "sl_course_linkedin_strategic_thinking",
+          "type": "course",
+          "title": "Strategic Thinking",
+          "creator": "LinkedIn Learning",
+          "recommended_horizon": "short_term"
+        }
+      ]
+    },
+    "influence_and_presence": {
+      "label": "Influence & Executive Presence",
+      "default_objectives": {
+        "short_term": [
+          {
+            "id": "ip_trust_with_key_stakeholders",
+            "label": "Build visible trust with 3–5 critical stakeholders.",
+            "stretch_factor": 3
+          }
+        ],
+        "mid_term": [
+          {
+            "id": "ip_shape_narrative",
+            "label": "Shape a clear narrative for your work that resonates with executives and peers.",
+            "stretch_factor": 3
+          }
+        ],
+        "long_term": [
+          {
+            "id": "ip_cross_functional_leader",
+            "label": "Be recognised as someone who can align diverse stakeholders on complex initiatives.",
+            "stretch_factor": 4
+          }
+        ]
+      },
+      "micro_actions": [
+        {
+          "id": "ip_weekly_1on1s",
+          "label": "Schedule or deepen 1:1s with 3 key stakeholders focused purely on understanding their priorities and constraints.",
+          "stretch_factor": 2
+        },
+        {
+          "id": "ip_meeting_recap",
+          "label": "After high-stakes meetings, send a short recap email (decision, owners, next steps) within 24 hours.",
+          "stretch_factor": 2
+        },
+        {
+          "id": "ip_story_rehearsal",
+          "label": "Rehearse one important presentation or update with a trusted peer and ask for feedback on clarity and confidence.",
+          "stretch_factor": 3
+        },
+        {
+          "id": "ip_conflict_conversation",
+          "label": "Pick one simmering conflict and initiate a structured, calm conversation to understand the other person’s view and reset expectations.",
+          "stretch_factor": 4
+        }
+      ],
+      "projects": [
+        {
+          "id": "ip_cross_functional_initiative",
+          "label": "Own a cross-functional initiative where success depends on influencing people who don’t report to you.",
+          "stretch_factor": 5
+        },
+        {
+          "id": "ip_townhall_story",
+          "label": "Design and deliver a short story or case study in a team or org-wide forum that connects your work to business impact.",
+          "stretch_factor": 4
+        }
+      ],
+      "learning_resources": [
+        {
+          "id": "ip_book_crucial_conversations",
+          "type": "book",
+          "title": "Crucial Conversations",
+          "creator": "Patterson et al.",
+          "recommended_horizon": "short_term"
+        },
+        {
+          "id": "ip_book_thank_you_for_arguing",
+          "type": "book",
+          "title": "Thank You for Arguing",
+          "creator": "Jay Heinrichs",
+          "recommended_horizon": "mid_term"
+        },
+        {
+          "id": "ip_course_executive_presence",
+          "type": "course",
+          "title": "Executive Presence for Technical Leaders",
+          "creator": "Generic Provider",
+          "recommended_horizon": "mid_term"
+        }
+      ]
+    },
+    "execution_mastery": {
+      "label": "Execution Mastery",
+      "default_objectives": {
+        "short_term": [
+          {
+            "id": "em_reliable_delivery",
+            "label": "Stabilise delivery by reducing unplanned fires and missed commitments.",
+            "stretch_factor": 3
+          }
+        ],
+        "mid_term": [
+          {
+            "id": "em_systems_for_scale",
+            "label": "Design simple systems so execution does not depend on your heroics.",
+            "stretch_factor": 4
+          }
+        ],
+        "long_term": [
+          {
+            "id": "em_crisis_leadership",
+            "label": "Be seen as a calm, reliable leader in high-pressure situations.",
+            "stretch_factor": 4
+          }
+        ]
+      },
+      "micro_actions": [
+        {
+          "id": "em_weekly_review",
+          "label": "Run a weekly 30-minute review of commitments with clear 'stop, start, continue' decisions.",
+          "stretch_factor": 2
+        },
+        {
+          "id": "em_risk_register",
+          "label": "Maintain a simple risk/issue list for key initiatives and update it weekly.",
+          "stretch_factor": 2
+        },
+        {
+          "id": "em_clear_handoffs",
+          "label": "For one project, define explicit handoffs (owner, deadline, quality bar) instead of assuming alignment.",
+          "stretch_factor": 3
+        },
+        {
+          "id": "em_stress_protocol",
+          "label": "Define a personal 'stress protocol' (sleep, movement, pause rituals) for crunch weeks and stick to it.",
+          "stretch_factor": 3
+        }
+      ],
+      "projects": [
+        {
+          "id": "em_process_improvement",
+          "label": "Lead a small process-improvement project that reduces rework, delays, or handoff confusion.",
+          "stretch_factor": 4
+        },
+        {
+          "id": "em_incident_retrospective",
+          "label": "Facilitate a no-blame retrospective after a major incident and implement 1–2 systemic fixes.",
+          "stretch_factor": 4
+        }
+      ],
+      "learning_resources": [
+        {
+          "id": "em_book_atomic_habits",
+          "type": "book",
+          "title": "Atomic Habits",
+          "creator": "James Clear",
+          "recommended_horizon": "short_term"
+        },
+        {
+          "id": "em_book_high_output_management",
+          "type": "book",
+          "title": "High Output Management",
+          "creator": "Andrew Grove",
+          "recommended_horizon": "mid_term"
+        },
+        {
+          "id": "em_course_project_management_basics",
+          "type": "course",
+          "title": "Practical Project Management for Working Leaders",
+          "creator": "Generic Provider",
+          "recommended_horizon": "short_term"
+        }
+      ]
+    }
+  }
+}
